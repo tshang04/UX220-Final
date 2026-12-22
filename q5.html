@@ -4,15 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Responsive Image</title> 
+    <style>
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+    </style>
 </head>
+
 <body>
     <main>
-        <h3>Responsive Image</h3>
+        <h1>Responsive Image</h1>
         <figure>
             <picture>
                 <source srcset="readmeimages/400x600.png"
                     media="(orientation: portrait)">
-                <img src="readmeimages/728x200.png" />
+                <img src="readmeimages/728x200.png" alt="Responsive placeholder image showing dimensions" />
             </picture>
             <figcaption>responsive placeholder image</figcaption>
         </figure>
