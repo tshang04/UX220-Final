@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Action Attribute</title>
+</head>
+
+<body>
+    <header>
+        <h1>Post action attribute</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>http://localhost:3002/send/</h2>
+            <p>
+                This form will <strong>not</strong> work on GitHub Pages, because the address, <code>localhost:3002</code>, points to a local development server that is running exclusively on your own computer, rather than a publicly accessible server available on the internet. Additionally, since GitHub Pages serves webpages over HTTPS, submitting a form to an unencrypted <code>http://</code> URL will get blocked by modern web browsers as insecure mixed content.
+            </p>
+        </section>
+
+        <section>
+            <h2>https://dry-bayou-18746.herokuapp.com/send/</h2>
+            <p>
+                This form <strong>will</strong> work on GitHub Pages, assuming the Heroku server is actively running, and currently configured to accept cross-origin requests. Unlike the <code>localhost</code> code in the link address, this URL points directly to a live, publicly hosted back-end server on the internet, capable of receiving, and processing HTTP POST requests. Because it uses a secure <code>https://</code> URL link, it is also compatible with GitHub Pages' security requirements. 
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026</p>
+    </footer>
+
+</body>
+</html>

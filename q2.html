@@ -2,14 +2,27 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <title>The Magic 8 Ball</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+
     <style>
+        #answer {
+            color: red;
+            font-size: 2em;
+            font-family: 'Dancing Script', cursive;
+        }
     </style>
+
 </head>
 
 <body>
     <h1>The magic 8 ball</h1>
-    <input /><br />
-    <x-magic />
+    <input placeholder="ask me anything" /><br />
+    <x-magic></x-magic> 
+
     <script>
         class Magic8Ball extends HTMLElement{
             connectedCallback(){
@@ -17,14 +30,14 @@
 `
     <button id="question">Ask</button>
     <p id="answer"></p>
-`
+`;
                 this.button = document.querySelector("#question");
                 this.button.addEventListener("click", ()=>{
                     const answer = document.querySelector("#answer");
                     const aAnswers=["yes", "definitely", "no"];
                     const nAnswer = Math.floor(Math.random() * aAnswers.length);
                     answer.innerHTML = aAnswers[nAnswer];
-                })
+                }); 
             }
         }
 
